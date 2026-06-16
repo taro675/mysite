@@ -1,0 +1,54 @@
+@charset "utf-8";
+
+/* Zen Kurenaido */
+@import url('https://fonts.googleapis.com/css2?family=Zen+Kurenaido&display=swap');
+/* M PLUS 2 */
+@import url('https://fonts.googleapis.com/css2?family=M+PLUS+2:wght@100..900&display=swap');
+
+body{
+
+}
+
+.top{
+    background-image: url(../images/carpool.png);
+    background-size: cover;
+    width: 1500px;
+    height: 700px;
+}
+
+.gray{
+    background: linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3));
+    width: 1500px;
+    height: 700px;
+}
+
+.ttl{
+    font-size: 40px;
+    padding: 80px;
+    color: whitesmoke;
+    font-family: "M PLUS 2", sans-serif;
+    text-shadow: 8px 8px 3px rgba(0, 0, 0, 0.5);
+}
+
+.small{
+    font-size: 20px;
+}
+
+.lyrics{
+    margin: 80px;
+    text-align: right;
+    font-size: 20px;
+    line-height: 2.5;
+    font-family: "Zen Kurenaido", sans-serif;
+    color: whitesmoke;
+    text-shadow: 2px 2px 3px pink;
+}
+
+.button a{
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #b7eabf;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
