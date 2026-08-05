@@ -1,0 +1,1067 @@
+/* ===========================
+   リセット
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    font-family:
+        "Yu Gothic",
+        "Hiragino Sans",
+        sans-serif;
+
+    background:
+        linear-gradient(180deg,
+            #FFF8E8 0%,
+            #FFFCEB 40%,
+            #EAF9E5 100%);
+
+    color: #555;
+
+    overflow-x: hidden;
+
+    line-height: 1.8;
+
+}
+
+/* ===========================
+   Loading
+=========================== */
+
+#loading {
+
+    position: fixed;
+
+    width: 100%;
+
+    height: 100vh;
+
+    background: white;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    z-index: 9999;
+
+}
+
+.loader {
+
+    width: 80px;
+
+    height: 80px;
+
+    border-radius: 50%;
+
+    border: 8px solid #ffe7a8;
+
+    border-top: 8px solid #F4A259;
+
+    animation: spin 1s linear infinite;
+
+}
+
+@keyframes spin {
+
+    100% {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* ===========================
+   Header
+=========================== */
+
+header {
+
+    position: fixed;
+
+    top: 0;
+
+    width: 100%;
+
+    z-index: 999;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 18px 8%;
+
+    backdrop-filter: blur(10px);
+
+    background:
+        rgba(255, 255, 255, .55);
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, .08);
+
+}
+
+.logo {
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+    color: #E68A32;
+
+}
+
+nav ul {
+
+    display: flex;
+
+    gap: 25px;
+
+    list-style: none;
+
+}
+
+nav a {
+
+    text-decoration: none;
+
+    color: #4B7F3C;
+
+    font-weight: bold;
+
+    transition: .3s;
+
+    position: relative;
+
+}
+
+nav a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: -6px;
+
+    width: 0;
+
+    height: 3px;
+
+    border-radius: 20px;
+
+    background: #F4A259;
+
+    transition: .3s;
+
+}
+
+nav a:hover {
+
+    color: #F4A259;
+
+}
+
+nav a:hover::after {
+
+    width: 100%;
+
+}
+
+
+/* ===========================
+   Hero
+=========================== */
+
+.hero {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-around;
+
+    padding: 120px 8%;
+
+}
+
+.hero-text {
+
+    width: 45%;
+
+}
+
+.hero h1 {
+
+    font-size: 70px;
+
+    color: #E68A32;
+
+    margin-bottom: 25px;
+
+}
+
+.hero p {
+
+    font-size: 32px;
+
+    color: #69A44D;
+
+    margin-bottom: 35px;
+
+}
+
+.hero img {
+
+    width: 60%;
+
+    border-radius: 30px;
+
+    box-shadow:
+
+        0 25px 50px rgba(0, 0, 0, .15);
+
+    transition: .6s;
+
+}
+
+.hero img:hover {
+
+    transform:
+
+        scale(1.05) rotate(1deg);
+
+}
+
+
+/* ===========================
+   ボタン
+=========================== */
+
+.button {
+
+    display: inline-block;
+
+    padding:
+
+        15px 45px;
+
+    border-radius: 50px;
+
+    background:
+
+        linear-gradient(45deg,
+
+            #F4A259,
+
+            #FFD166);
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 20px;
+
+    transition: .4s;
+
+    box-shadow:
+
+        0 15px 25px rgba(244, 162, 89, .3);
+
+}
+
+.button:hover {
+
+    transform:
+
+        translateY(-5px);
+
+    box-shadow:
+
+        0 20px 40px rgba(244, 162, 89, .45);
+
+}
+
+
+/* ===========================
+   共通Section
+=========================== */
+
+section {
+
+    padding:
+
+        120px 10%;
+
+}
+
+
+/* ===========================
+   カード
+=========================== */
+
+.card {
+
+    background:
+
+        rgba(255, 255, 255, .55);
+
+    backdrop-filter:
+
+        blur(12px);
+
+    border-radius: 30px;
+
+    margin: 80px auto;
+
+    box-shadow:
+
+        0 20px 45px rgba(0, 0, 0, .08);
+
+}
+
+.card h2 {
+
+    text-align: center;
+
+    color: #E68A32;
+
+    margin-bottom: 50px;
+
+    font-size: 42px;
+
+}
+
+.content {
+
+    display: flex;
+
+    gap: 50px;
+
+    align-items: center;
+
+}
+
+.content img {
+
+    width: 45%;
+
+    border-radius: 25px;
+
+    transition: .5s;
+
+}
+
+.content img:hover {
+
+    transform:
+
+        scale(1.05);
+
+}
+
+.content p {
+
+    margin-bottom: 20px;
+
+    font-size: 18px;
+
+}
+
+
+/* ===========================
+   好きな理由
+=========================== */
+
+.reason-box {
+
+    display: grid;
+
+    grid-template-columns:
+
+        repeat(3, 1fr);
+
+    gap: 30px;
+
+}
+
+.reason {
+
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 35px;
+
+    transition: .4s;
+
+    box-shadow:
+
+        0 15px 30px rgba(0, 0, 0, .08);
+
+}
+
+.reason:hover {
+
+    transform:
+
+        translateY(-10px);
+
+}
+
+.reason h3 {
+
+    color: #69A44D;
+
+    margin-bottom: 15px;
+
+}
+
+.reason p {
+
+    font-size: 17px;
+
+}
+
+
+/* ===========================
+   フェードイン初期状態
+=========================== */
+
+.fade {
+
+    opacity: 0;
+
+    transform: translateY(50px);
+
+    transition: 1s;
+
+}
+
+.fade.show {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+}
+
+
+/* ===========================
+   レスポンシブ（基本）
+=========================== */
+
+@media(max-width:900px) {
+
+    .hero {
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+    .hero-text {
+
+        width: 100%;
+
+    }
+
+    .hero img {
+
+        width: 90%;
+
+        margin-top: 40px;
+
+    }
+
+    .content {
+
+        flex-direction: column;
+
+    }
+
+    .content img {
+
+        width: 100%;
+
+    }
+
+    .reason-box {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    nav ul {
+
+        gap: 15px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+    .hero h1 {
+
+        font-size: 48px;
+
+    }
+
+    .hero p {
+
+        font-size: 24px;
+
+    }
+
+}
+
+/*==============================
+画像ギャラリー
+==============================*/
+
+#gallery {
+
+    text-align: center;
+
+}
+
+#gallery h2 {
+
+    font-size: 42px;
+
+    color: #E68A32;
+
+    margin-bottom: 50px;
+
+}
+
+.gallery {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 30px;
+
+}
+
+.gallery img {
+
+    width: 100%;
+
+    border-radius: 25px;
+
+    cursor: pointer;
+
+    transition: .5s;
+
+    box-shadow:
+
+        0 10px 30px rgba(0, 0, 0, .12);
+
+}
+
+.gallery img:hover {
+
+    transform:
+
+        scale(1.08) rotate(2deg);
+
+    box-shadow:
+
+        0 25px 45px rgba(0, 0, 0, .2);
+
+}
+
+
+/*==============================
+動画
+==============================*/
+
+#movie {
+
+    text-align: center;
+
+}
+
+#movie h2 {
+
+    color: #69A44D;
+
+    font-size: 42px;
+
+    margin-bottom: 40px;
+
+}
+
+.movie-box {
+
+    width: 85%;
+
+    margin: auto;
+
+}
+
+.movie-box video {
+
+    width: 100%;
+
+    border-radius: 30px;
+
+    box-shadow:
+
+        0 20px 40px rgba(0, 0, 0, .15);
+
+    transition: .4s;
+
+}
+
+.movie-box video:hover {
+
+    transform: scale(1.02);
+
+}
+
+
+/*==============================
+まとめ
+==============================*/
+
+#summary p {
+
+    max-width: 900px;
+
+    margin: auto;
+
+    font-size: 20px;
+
+    text-align: center;
+
+}
+
+
+/*==============================
+Footer
+==============================*/
+
+footer {
+
+    background: #9FD38A;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px;
+
+    margin-top: 80px;
+
+}
+
+footer p {
+
+    letter-spacing: 2px;
+
+}
+
+
+/*==============================
+Topへ戻るボタン
+==============================*/
+
+#topButton {
+
+    position: fixed;
+
+    right: 30px;
+
+    bottom: 30px;
+
+    width: 60px;
+
+    height: 60px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #F4A259;
+
+    color: white;
+
+    font-size: 24px;
+
+    cursor: pointer;
+
+    display: none;
+
+    transition: .4s;
+
+    box-shadow:
+
+        0 10px 25px rgba(0, 0, 0, .2);
+
+    z-index: 1000;
+
+}
+
+#topButton:hover {
+
+    transform: translateY(-8px);
+
+    background: #E68A32;
+
+}
+
+
+/*==============================
+スクロールバー
+==============================*/
+
+::-webkit-scrollbar {
+
+    width: 12px;
+
+}
+
+::-webkit-scrollbar-track {
+
+    background: #FFF8E8;
+
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: #F4A259;
+
+    border-radius: 20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: #E68A32;
+
+}
+
+
+/*==============================
+背景装飾
+==============================*/
+
+body::before {
+
+    content: "";
+
+    position: fixed;
+
+    top: -150px;
+
+    left: -150px;
+
+    width: 350px;
+
+    height: 350px;
+
+    background: rgba(255, 200, 120, .18);
+
+    border-radius: 50%;
+
+    filter: blur(60px);
+
+    animation: float1 12s infinite alternate;
+
+    z-index: -1;
+
+}
+
+body::after {
+
+    content: "";
+
+    position: fixed;
+
+    right: -150px;
+
+    bottom: -150px;
+
+    width: 350px;
+
+    height: 350px;
+
+    background: rgba(120, 220, 140, .18);
+
+    border-radius: 50%;
+
+    filter: blur(60px);
+
+    animation: float2 15s infinite alternate;
+
+    z-index: -1;
+
+}
+
+@keyframes float1 {
+
+    0% {
+
+        transform: translateY(0);
+
+    }
+
+    100% {
+
+        transform: translateY(80px);
+
+    }
+
+}
+
+@keyframes float2 {
+
+    0% {
+
+        transform: translateX(0);
+
+    }
+
+    100% {
+
+        transform: translateX(-80px);
+
+    }
+
+}
+
+
+/*==============================
+カードアニメーション
+==============================*/
+
+.card {
+
+    transition: .5s;
+
+}
+
+.card:hover {
+
+    transform: translateY(-10px);
+
+}
+
+
+/*==============================
+タイトルアニメーション
+==============================*/
+
+h2 {
+
+    animation: fadeUp 1s ease;
+
+}
+
+@keyframes fadeUp {
+
+    0% {
+
+        opacity: 0;
+
+        transform: translateY(40px);
+
+    }
+
+    100% {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/*==============================
+ボタンの波紋
+==============================*/
+
+.button {
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+.button::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 20px;
+
+    height: 20px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, .5);
+
+    top: 50%;
+
+    left: 50%;
+
+    transform: translate(-50%, -50%) scale(0);
+
+    transition: .6s;
+
+}
+
+.button:hover::before {
+
+    transform: translate(-50%, -50%) scale(18);
+
+    opacity: 0;
+
+}
+
+
+/*==============================
+画像のふわふわ
+==============================*/
+
+.hero img {
+
+    animation: floatImage 4s ease-in-out infinite;
+
+}
+
+@keyframes floatImage {
+
+    0% {
+
+        transform: translateY(0);
+
+    }
+
+    50% {
+
+        transform: translateY(-12px);
+
+    }
+
+    100% {
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/*==============================
+セクション余白
+==============================*/
+
+section {
+
+    position: relative;
+
+}
+
+
+/*==============================
+スマホ
+==============================*/
+
+@media(max-width:768px) {
+
+    header {
+
+        flex-direction: column;
+
+        gap: 15px;
+
+        padding: 15px;
+
+    }
+
+    nav ul {
+
+        justify-content: center;
+
+        gap: 12px;
+
+    }
+
+    .hero {
+
+        padding-top: 160px;
+
+    }
+
+    .hero h1 {
+
+        font-size: 42px;
+
+    }
+
+    .hero p {
+
+        font-size: 22px;
+
+    }
+
+    .card {
+
+        padding: 30px;
+
+    }
+
+    #gallery h2,
+    #movie h2 {
+
+        font-size: 34px;
+
+    }
+
+    .movie-box {
+
+        width: 100%;
+
+    }
+
+    #topButton {
+
+        width: 50px;
+
+        height: 50px;
+
+        right: 15px;
+
+        bottom: 15px;
+
+    }
+
+}
